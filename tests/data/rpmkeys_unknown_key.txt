@@ -1,0 +1,8 @@
+@PATH@:
+    Header OpenPGP DSA signature: NOTFOUND
+    Header OpenPGP V4 RSA/SHA512 signature, key ID fd533c07c264648f: NOKEY
+    Header OpenPGP signature: NOTFOUND
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK
+    Legacy OpenPGP DSA signature: NOTFOUND
+    Legacy OpenPGP RSA signature: NOTFOUND

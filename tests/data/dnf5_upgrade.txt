@@ -1,0 +1,9 @@
+Package          Arch   Version Repository        Size
+Upgrading:
+ foo             noarch 0:2-1   @commandline   0.0   B
+   replacing foo noarch 0:1-1   @commandline   0.0   B
+
+Transaction Summary:
+ Upgrading:          1 package
+ Replacing:          1 package
+

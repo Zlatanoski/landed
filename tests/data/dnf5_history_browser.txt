@@ -1,0 +1,364 @@
+[
+  {
+    "id": 55,
+    "start_time": 1709000000,
+    "end_time": 1709000120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:16.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:15.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "start_time": 1708400000,
+    "end_time": 1708400120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:15.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:14.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "start_time": 1707800000,
+    "end_time": 1707800120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:14.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:13.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "start_time": 1707200000,
+    "end_time": 1707200120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:13.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:12.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "start_time": 1706600000,
+    "end_time": 1706600120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:12.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:11.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "start_time": 1706000000,
+    "end_time": 0,
+    "user_id": 1000,
+    "status": "Started",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:11.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:10.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "start_time": 1705400000,
+    "end_time": 1705400120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:10.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:9.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "start_time": 1704800000,
+    "end_time": 1704800120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:9.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:8.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "start_time": 1704200000,
+    "end_time": 1704200120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:8.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:7.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "start_time": 1703600000,
+    "end_time": 1703600120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:7.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:6.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "start_time": 1703000000,
+    "end_time": 1703000120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:6.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:5.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "start_time": 1702400000,
+    "end_time": 1702400120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:5.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:4.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "start_time": 1701800000,
+    "end_time": 1701800120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:4.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:3.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "start_time": 1701200000,
+    "end_time": 1701200120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:3.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:2.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "start_time": 1700600000,
+    "end_time": 1700600120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:2.0-1.x86_64",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "vendor"
+      },
+      {
+        "nevra": "browser-0:1.0-1.x86_64",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "start_time": 1700000000,
+    "end_time": 1700000120,
+    "user_id": 1000,
+    "status": "Ok",
+    "releasever": "44",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "browser-0:1.0-1.x86_64",
+        "action": "Install",
+        "reason": "User",
+        "repository": "@commandline"
+      }
+    ]
+  }
+]

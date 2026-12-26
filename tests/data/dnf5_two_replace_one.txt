@@ -1,0 +1,18 @@
+Package          Arch   Version Repository        Size
+Upgrading:
+ bar             noarch 0:2-1   @commandline   0.0   B
+   replacing bar noarch 0:1-1   @commandline   0.0   B
+ foo             noarch 0:2-1   @commandline   0.0   B
+   replacing foo noarch 0:1-1   @commandline   0.0   B
+Installing:
+ dep             noarch 0:1-1   @commandline   0.0   B
+ foo-extra       noarch 0:2-1   @commandline   0.0   B
+   replacing foo noarch 0:1-1   @commandline   0.0   B
+ foo-libs        noarch 0:2-1   @commandline   0.0   B
+   replacing foo noarch 0:1-1   @commandline   0.0   B
+
+Transaction Summary:
+ Installing:         3 packages
+ Upgrading:          2 packages
+ Replacing:          2 packages
+

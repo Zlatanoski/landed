@@ -1,0 +1,15 @@
+[project]
+name = "landed"
+version = "0.2.0"
+description = "Drag-and-drop app installer for AppImages, archives and RPMs"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+# PySide6 and the rpm bindings come from the system packages.
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+qt_api = "pyside6"

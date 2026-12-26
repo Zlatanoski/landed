@@ -1,0 +1,12 @@
+Package              Arch   Version       Repository      Size
+Installing:
+ geany               x86_64 0:2.1-5.fc45  fedora      12.0 MiB
+Installing dependencies:
+ geany-libgeany      x86_64 0:2.1-5.fc45  fedora       4.0 MiB
+Installing weak dependencies:
+ xorg-x11-fonts-misc noarch 0:7.5-43.fc45 fedora       6.1 MiB
+ xterm               x86_64 0:411-1.fc45  fedora       1.9 MiB
+
+Transaction Summary:
+ Installing:         4 packages
+

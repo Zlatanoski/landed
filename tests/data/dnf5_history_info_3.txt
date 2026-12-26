@@ -1,0 +1,25 @@
+[
+  {
+    "id":3,
+    "start_time":1798200251,
+    "end_time":1798200251,
+    "rpmdb_version_begin":"45992774110d111ab7e122dbff6193bda176cd8f4d0fe25737e9bdf90276a813",
+    "rpmdb_version_end":"d2ed4ad3181637077fbaa3e7e6fda82a71fd42426afae55d5e35a3b42ef822a9",
+    "user_id":0,
+    "user_name":"0 Super User <root>",
+    "status":"Ok",
+    "releasever":"45",
+    "description":"dnf5 install -y \/tmp\/bar-1-1.noarch.rpm",
+    "comment":"",
+    "packages":[
+      {
+        "nevra":"bar-0:1-1.noarch",
+        "action":"Install",
+        "reason":"User",
+        "repository":"@commandline"
+      }
+    ],
+    "groups":[],
+    "environments":[]
+  }
+]

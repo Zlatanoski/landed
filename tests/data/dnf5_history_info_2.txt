@@ -1,0 +1,31 @@
+[
+  {
+    "id":2,
+    "start_time":1798200250,
+    "end_time":1798200250,
+    "rpmdb_version_begin":"697e3b86d0fc521cc3dcef20fed21edceddd42d4657a0e0c3dc333ce18e0e60e",
+    "rpmdb_version_end":"45992774110d111ab7e122dbff6193bda176cd8f4d0fe25737e9bdf90276a813",
+    "user_id":0,
+    "user_name":"0 Super User <root>",
+    "status":"Ok",
+    "releasever":"45",
+    "description":"dnf5 install -y --comment=app-installer-owned-fedcba9876543210fedcba9876543210 \/tmp\/foo-2-1.noarch.rpm",
+    "comment":"app-installer-owned-fedcba9876543210fedcba9876543210",
+    "packages":[
+      {
+        "nevra":"foo-0:2-1.noarch",
+        "action":"Upgrade",
+        "reason":"User",
+        "repository":"@commandline"
+      },
+      {
+        "nevra":"foo-0:1-1.noarch",
+        "action":"Replaced",
+        "reason":"User",
+        "repository":"@System"
+      }
+    ],
+    "groups":[],
+    "environments":[]
+  }
+]

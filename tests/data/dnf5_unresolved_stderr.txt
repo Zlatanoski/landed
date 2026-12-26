@@ -1,0 +1,7 @@
+Updating and loading repositories:
+Repositories loaded.
+Failed to resolve the transaction:
+Problem: conflicting requests
+  - nothing provides obsrepo >= 2 needed by usesobs-1-1.noarch from @commandline
+You can try to add to command line:
+  --skip-broken to skip uninstallable packages

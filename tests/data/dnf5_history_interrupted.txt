@@ -1,0 +1,71 @@
+[
+  {
+    "id": 4,
+    "start_time": 1798217976,
+    "end_time": 1798217976,
+    "user_id": 0,
+    "status": "Ok",
+    "releasever": "45",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "slow-0:3-1.noarch",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "@commandline"
+      },
+      {
+        "nevra": "slow-0:1-1.noarch",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      },
+      {
+        "nevra": "slow-0:2-1.noarch",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "start_time": 1798217975,
+    "end_time": 0,
+    "user_id": 0,
+    "status": "Started",
+    "releasever": "45",
+    "comment": "",
+    "packages": [
+      {
+        "nevra": "slow-0:2-1.noarch",
+        "action": "Upgrade",
+        "reason": "User",
+        "repository": "@commandline"
+      },
+      {
+        "nevra": "slow-0:1-1.noarch",
+        "action": "Replaced",
+        "reason": "User",
+        "repository": "@System"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "start_time": 1798217975,
+    "end_time": 1798217975,
+    "user_id": 0,
+    "status": "Ok",
+    "releasever": "45",
+    "comment": "app-installer-owned-60d95bafa4ae84fa0f5019bb8beeae9b",
+    "packages": [
+      {
+        "nevra": "slow-0:1-1.noarch",
+        "action": "Install",
+        "reason": "User",
+        "repository": "@commandline"
+      }
+    ]
+  }
+]

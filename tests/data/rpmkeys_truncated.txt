@@ -1,0 +1,11 @@
+@PATH@:
+    Header OpenPGP V4 RSA/SHA512 signature, key fingerprint: eb4c1bfd4f042f6dddccec917721f63bd38b4796: OK
+    Header SHA256 digest: OK
+    Payload SHA3-256 digest: NOTFOUND
+    Payload SHA3-256 ALT digest: NOTFOUND
+    Payload SHA512 digest: NOTFOUND
+    Payload SHA512 ALT digest: NOTFOUND
+    Payload SHA256 ALT digest: BAD (Expected 5d7fc9556e960d06b1dae31730834a8b8c2ee900efec0ec121918867214b52ae != 5dfe09f0d8b191df3ac76b0b5203a4a2e3810cb0e07c26f9ab38f0a69283b6ef)
+    Payload SHA256 digest: BAD (Expected e751be7df9107f2bb3e4bc2a744fffdd55d366f0dda650962909c91ae6b3cae9 != 5dfe09f0d8b191df3ac76b0b5203a4a2e3810cb0e07c26f9ab38f0a69283b6ef)
+    Legacy OpenPGP DSA signature: NOTFOUND
+    Legacy OpenPGP RSA signature: NOTFOUND

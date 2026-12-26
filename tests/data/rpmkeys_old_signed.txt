@@ -1,0 +1,14 @@
+@PATH@:
+    Header OpenPGP DSA signature: NOTFOUND
+    Header OpenPGP V3 RSA/SHA256 signature, key ID 7edc6ad6e8e40fde: NOKEY
+    Header OpenPGP signature: NOTFOUND
+    Header SHA3-256 digest: NOTFOUND
+    Header SHA256 digest: NOTFOUND
+    Payload SHA3-256 digest: NOTFOUND
+    Payload SHA3-256 ALT digest: NOTFOUND
+    Payload SHA512 digest: NOTFOUND
+    Payload SHA512 ALT digest: NOTFOUND
+    Payload SHA256 digest: NOTFOUND
+    Payload SHA256 ALT digest: NOTFOUND
+    Legacy OpenPGP DSA signature: NOTFOUND
+    Legacy OpenPGP V3 RSA/SHA256 signature, key ID 7edc6ad6e8e40fde: NOKEY

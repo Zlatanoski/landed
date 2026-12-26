@@ -1,0 +1,7 @@
+Package Arch   Version Repository        Size
+Installing:
+ foo    noarch 0:1-1   @commandline   0.0   B
+
+Transaction Summary:
+ Installing:         1 package
+

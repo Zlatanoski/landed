@@ -1,0 +1,4 @@
+[main]
+plugins = 1
+protected_packages = dnf5,glob:/etc/dnf/protected.d/*.conf,setup,sudo,systemd,systemd-udev,dnf5,grub2-efi-ia32,grub2-efi-x64,grub2-pc,grub2-tools-minimal,selinux-policy-targeted,sudo,systemd,systemd-udev,shim-aa64,shim-arm,shim-ia32,shim-x64,plasma-desktop,setup,setup,sudo,systemd,systemd-udev
+proxy = 

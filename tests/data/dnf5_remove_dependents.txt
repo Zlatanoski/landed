@@ -1,0 +1,9 @@
+Package  Arch   Version Repository        Size
+Removing:
+ dep     noarch 0:1-1   @commandline   0.0   B
+Removing dependent packages:
+ usesdep noarch 0:1-1   @commandline   0.0   B
+
+Transaction Summary:
+ Removing:           2 packages
+

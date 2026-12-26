@@ -1,0 +1,4 @@
+@PATH@:
+    Header OpenPGP V4 RSA/SHA512 signature, key fingerprint: eb4c1bfd4f042f6dddccec917721f63bd38b4796: REVOKED
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK

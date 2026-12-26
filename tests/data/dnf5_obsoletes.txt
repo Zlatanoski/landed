@@ -1,0 +1,9 @@
+Package             Arch   Version Repository        Size
+Installing:
+ obsrepo            noarch 0:2-1   @commandline   0.0   B
+   replacing victim noarch 0:1-1   @commandline   0.0   B
+
+Transaction Summary:
+ Installing:         1 package
+ Replacing:          1 package
+

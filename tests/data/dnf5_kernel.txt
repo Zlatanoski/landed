@@ -1,0 +1,15 @@
+Package               Arch   Version          Repository        Size
+Removing:
+ kernel-core          x86_64 0:7.3.9-300.fc45 updates      102.5 MiB
+Removing dependent packages:
+ kernel               x86_64 0:7.3.9-300.fc45 updates        0.0   B
+ kernel-modules       x86_64 0:7.3.9-300.fc45 updates       80.4 MiB
+ kernel-modules-core  x86_64 0:7.3.9-300.fc45 updates       52.4 MiB
+ kernel-modules-extra x86_64 0:7.3.9-300.fc45 updates        2.8 MiB
+Installing:
+ kernel-core          x86_64 0:99-1           @commandline   0.0   B
+
+Transaction Summary:
+ Installing:         1 package
+ Removing:           5 packages
+

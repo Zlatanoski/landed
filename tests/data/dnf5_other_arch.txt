@@ -1,0 +1,9 @@
+Package              Arch   Version Repository        Size
+Upgrading:
+ selfobs             i686   0:2-1   @commandline   0.0   B
+   replacing selfobs x86_64 0:1-1   @commandline   0.0   B
+
+Transaction Summary:
+ Upgrading:          1 package
+ Replacing:          1 package
+
